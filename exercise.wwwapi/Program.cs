@@ -1,7 +1,7 @@
 using exercise.wwwapi.EndPoints;
 using exercise.wwwapi.Models;
 using exercise.wwwapi.Repository;
-
+using Microsoft.Azure.Functions.Worker;
 
 var builder = WebApplication.CreateBuilder(args);
 builder.Services.AddControllers();
