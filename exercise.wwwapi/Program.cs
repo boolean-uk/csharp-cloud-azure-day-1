@@ -26,7 +26,7 @@ builder.Services.AddScoped<IDatabaseRepository<Todo>, DatabaseRepository<Todo>>(
 var app = builder.Build();
 
 // Use the CORS policy
-app.UseCors("AllowAll");
+app.UseCors("FrontendPolicy");
 
 // Configure the HTTP request pipeline.
 if (app.Environment.IsDevelopment())
