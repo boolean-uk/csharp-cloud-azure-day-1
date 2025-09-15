@@ -7,11 +7,11 @@ namespace exercise.wwwapi.EndPoints
   {
     public static void ConfigureTodoAPI(this WebApplication app)
     {
-            app.MapGet("/", GetIndex);
-            app.MapGet("/todos", GetTodos);
-      app.MapPost("/todos", CreateTodo);
-      app.MapPut("/todos/{id:int}", UpdateTodo);
-      app.MapDelete("/todos/{id:int}", DeleteTodo);
+            app.MapGet("/api/", GetIndex);
+            app.MapGet("/api/todos", GetTodos);
+      app.MapPost("/api/todos", CreateTodo);
+      app.MapPut("/api/todos/{id:int}", UpdateTodo);
+      app.MapDelete("/api/todos/{id:int}", DeleteTodo);
     }
 
     private static async Task<IResult> GetIndex(IDatabaseRepository<Todo> repository)
