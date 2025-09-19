@@ -26,7 +26,6 @@ For this exercise you should get a a full stack web application working in Azure
 - Swap out the InMemory database for a cloud hosted one e.g. your NEON instance
 
 ## Notes
-
 - Where applicable: 
 	- using free tiers (F1) to create Azure items
 	- use the students_infrastructure Resource Group 
