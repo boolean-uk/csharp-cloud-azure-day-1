@@ -9,9 +9,9 @@ builder.Services.AddControllers();
 // Add CORS service with policy that allows any origin
 builder.Services.AddCors(options =>
 {
-    options.AddPolicy("AllowAll", builder =>
+    options.AddPolicy("FrontendPolicy", builder =>
     {
-        builder.AllowAnyOrigin()
+        builder.WithOrigins("https://yellow-plant-0e4426903.2.azurestaticapps.net")
                .AllowAnyMethod()
                .AllowAnyHeader();
     });
@@ -25,8 +25,6 @@ builder.Services.AddScoped<IDatabaseRepository<Todo>, DatabaseRepository<Todo>>(
 
 var app = builder.Build();
 
-// Use the CORS policy
-app.UseCors("AllowAll");
 
 // Configure the HTTP request pipeline.
 if (app.Environment.IsDevelopment())
@@ -37,5 +35,7 @@ if (app.Environment.IsDevelopment())
 
 app.ConfigureTodoAPI();
 app.UseHttpsRedirection();
+// Use the CORS policy
+app.UseCors("FrontendPolicy");
 app.MapControllers();
 app.Run();

@@ -1,6 +1,2 @@
-import "react";
-
-const url = import.meta.env.VITE_ENDPOINT_URL; //|| "http://localhost:5168";
-
-// ensure trailing / is removed
-export const API_URL = url.replace(/\/$/, "");
+const url = "https://mathiashandelandtodoappapi-fbeddnaeg2fshfh6.canadacentral-01.azurewebsites.net";
+export const API_URL = url;
